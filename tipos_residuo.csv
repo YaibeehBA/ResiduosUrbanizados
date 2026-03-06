@@ -1,0 +1,11 @@
+id_tipo_residuo,nombre,categoria,descripcion
+1,Residuos de cocina,Orgánico,Restos de comida y desperdicios orgánicos
+2,Papel y cartón,Reciclable,Periódicos revistas cajas de cartón
+3,Plástico PET,Reciclable,Botellas de plástico y envases PET
+4,Vidrio,Reciclable,Botellas y envases de vidrio
+5,Metal,Reciclable,Latas de aluminio y otros metales
+6,Residuos sanitarios,No_reciclable,Pañales toallas sanitarias etc
+7,Restos de jardín,Orgánico,Hojas ramas y residuos vegetales
+8,Plástico no reciclable,No_reciclable,Plásticos que no se pueden reciclar
+9,Textiles,Reciclable,Ropa y telas en buen estado
+10,Electrónicos,Reciclable,Dispositivos electrónicos pequeños

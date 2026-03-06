@@ -1,0 +1,11 @@
+id_ubicacion,nombre,direccion,tipo_zona,numero_viviendas
+1,Villa Los Pinos,Calle Principal 123,Residencial,45
+2,Conjunto San Carlos,Avenida Central 456,Residencial,32
+3,Plaza Comercial Norte,Boulevard Norte 789,Comercial,8
+4,Residencial Las Flores,Calle Flores 234,Residencial,28
+5,Centro Comercial Sur,Avenida Sur 567,Comercial,12
+6,Urbanización El Bosque,Calle Bosque 890,Mixta,38
+7,Complejo Los Cedros,Avenida Cedros 345,Residencial,50
+8,Plaza de Negocios,Boulevard Empresarial 678,Comercial,15
+9,Fraccionamiento Valle Verde,Calle Valle 901,Residencial,42
+10,Centro Mixto Alameda,Avenida Alameda 123,Mixta,25
